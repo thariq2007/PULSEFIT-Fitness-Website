@@ -1,0 +1,116 @@
+@media (max-width: 1050px) {
+  .container { width: min(var(--container), calc(100% - 48px)); }
+  .nav-links { gap: 16px; }
+  .nav-link { font-size: 10px; }
+  .program-card { min-height: 390px; }
+  .program-card-content { left: 16px; right: 16px; }
+  .program-card h3 { font-size: 27px; }
+  .why-layout { gap: 45px; }
+  .footer-main { gap: 28px; }
+}
+@media (max-width: 800px) {
+  .section-pad { padding: 88px 0; }
+  .container { width: min(var(--container), calc(100% - 40px)); }
+  .navbar { min-height: 72px; }
+  .menu-toggle { display: flex; flex-direction: column; justify-content: center; gap: 5px; width: 42px; height: 42px; padding: 9px; border: 1px solid var(--line); background: transparent; cursor: pointer; }
+  .menu-toggle span { width: 100%; height: 2px; background: #fff; transition: transform .2s, opacity .2s; }
+  .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(7px) rotate(45deg); }
+  .menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-7px) rotate(-45deg); }
+  .nav-links { position: fixed; top: 107px; left: 0; right: 0; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 15px 24px 28px; background: rgba(16,16,16,.98); border-bottom: 1px solid var(--line); transform: translateY(-12px); opacity: 0; visibility: hidden; transition: opacity .2s, transform .2s, visibility .2s; }
+  .nav-links.is-open { transform: translateY(0); opacity: 1; visibility: visible; }
+  .nav-link { padding: 13px 0; border-bottom: 1px solid rgba(255,255,255,.08); font-size: 12px; }
+  .nav-link::after { display: none; }
+  .nav-cta { margin-top: 16px; }
+  .hero { min-height: 660px; }
+  .hero-image { background-position: 59% center; }
+  .hero h1 { font-size: clamp(72px, 12vw, 105px); }
+  .hero-stamp { width: 110px; height: 110px; right: 35px; bottom: 80px; }
+  .hero-stamp strong { font-size: 20px; }
+  .intro-grid, .why-layout, .contact-grid { grid-template-columns: 1fr; gap: 55px; }
+  .intro-visual { max-width: 570px; min-height: 430px; }
+  .intro-visual img { height: 430px; }
+  .intro-copy { max-width: 650px; }
+  .program-grid { grid-template-columns: repeat(2, 1fr); }
+  .program-card { min-height: 430px; }
+  .why-heading { max-width: 550px; }
+  .benefit-grid { gap: 0 30px; }
+  .trainer-photo { height: 310px; }
+  .trainer-info h3 { font-size: 25px; }
+  .plans-grid { gap: 10px; }
+  .plan-card { padding: 22px; }
+  .plan-card h3 { font-size: 39px; }
+  .plan-price { font-size: 48px; }
+  .testimonial-card { padding: 20px; }
+  .testimonial-top { flex-wrap: wrap; }
+  .rating { margin-left: 0; }
+  .footer-main { grid-template-columns: 1.5fr 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+  .container { width: calc(100% - 36px); }
+  .section-pad { padding: 72px 0; }
+  .announcement { gap: 8px; padding-inline: 10px; font-size: 8px; letter-spacing: .08em; }
+  .announcement a { font-size: 8px; white-space: nowrap; }
+  .navbar { min-height: 68px; }
+  .nav-links { top: 103px; }
+  .brand-name { font-size: 23px; }
+  .hero { min-height: 700px; align-items: flex-start; }
+  .hero-image { background-image: linear-gradient(90deg, rgba(10,10,10,.9), rgba(10,10,10,.5)), linear-gradient(0deg, rgba(10,10,10,.8), transparent 65%), url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=85"); background-position: 60% center; }
+  .hero-content { padding-top: 95px; }
+  .hero h1 { font-size: clamp(65px, 16vw, 92px); }
+  .hero-copy { max-width: 340px; font-size: 12px; }
+  .hero-actions { align-items: stretch; flex-direction: column; max-width: 260px; }
+  .hero-actions .button { justify-content: space-between; }
+  .hero-stamp { width: 86px; height: 86px; right: 23px; bottom: 78px; }
+  .hero-stamp span, .hero-stamp small { font-size: 5px; }
+  .hero-stamp strong { font-size: 16px; }
+  .hero-bottom { left: 18px; right: 18px; bottom: 18px; font-size: 7px; }
+  .hero-bottom i { width: 25px; }
+  .vertical-note { display: none; }
+  .intro-grid { gap: 40px; }
+  .intro-visual { min-height: 340px; }
+  .intro-visual img { width: 92%; height: 340px; }
+  .intro-outline { font-size: 75px; }
+  .intro-copy h2, .section-heading h2, .why-heading h2, .contact-copy h2 { font-size: clamp(51px, 13vw, 70px); }
+  .intro-copy .lead, .contact-copy .lead { font-size: 15px; }
+  .section-heading { display: block; margin-bottom: 32px; }
+  .section-side-copy { margin-top: 18px; text-align: left; }
+  .program-grid { grid-template-columns: 1fr; gap: 12px; }
+  .program-card { min-height: 420px; }
+  .benefit-grid { grid-template-columns: 1fr 1fr; gap: 0 18px; }
+  .benefit { min-height: 200px; }
+  .benefit h3 { font-size: 22px; }
+  .benefit p { font-size: 10px; }
+  .trainer-grid { grid-template-columns: 1fr; gap: 30px; }
+  .trainer-photo { height: 390px; }
+  .trainer-card { max-width: 460px; }
+  .campaign { min-height: 510px; }
+  .campaign-bg { background-position: 58% center; }
+  .campaign h2 { font-size: clamp(68px, 17vw, 100px); }
+  .campaign-content > p:not(.eyebrow) { max-width: 290px; font-size: 12px; }
+  .campaign-side { right: 12px; bottom: 20px; font-size: 6px; }
+  .plans-grid { grid-template-columns: 1fr; gap: 18px; }
+  .plan-card { min-height: 420px; padding: 27px; }
+  .plan-card.popular { transform: none; margin-top: 10px; }
+  .testimonial-grid { grid-template-columns: 1fr; gap: 12px; }
+  .testimonial-card { min-height: 210px; padding: 24px; }
+  .testimonial-top { flex-wrap: nowrap; }
+  .rating { margin-left: auto; }
+  .contact-grid { gap: 40px; }
+  .contact-details { gap: 20px; }
+  .enquiry-form { padding: 23px 18px; }
+  .two-col { grid-template-columns: 1fr; gap: 0; }
+  .footer { padding-top: 55px; }
+  .footer-main { grid-template-columns: 1fr 1fr; gap: 35px 22px; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; gap: 9px; }
+}
+@media (max-width: 360px) {
+  .hero h1 { font-size: 60px; }
+  .hero-stamp { display: none; }
+  .benefit-grid { grid-template-columns: 1fr; }
+  .benefit { min-height: 165px; }
+  .contact-details { grid-template-columns: 1fr; }
+  .contact-details div:last-child { grid-column: auto; }
+}
