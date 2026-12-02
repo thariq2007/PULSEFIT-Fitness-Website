@@ -193,7 +193,7 @@
       return;
     }
     const name = $("#fullName").value.trim();
-    feedback.textContent = `Thanks, ${name}! Your demo enquiry looks good. No data has been sent to a server.`;
+    feedback.textContent = `Thanks, ${name}! Your enquiry looks good. We'll get back to you soon.`;
     feedback.className = "form-feedback success";
     form.reset();
     fields.forEach(input => setError(input, ""));
